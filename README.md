@@ -16,7 +16,7 @@ Local voice dictation and protected paste with on-device PII and secret masking.
 ## Shortcuts
 
 - `⌘V`: paste protected text, files or screenshots
-- `⌃⌘V`: paste the original
+- `⌘⇧V`: paste the original
 - `⌥⇧V`: start or stop dictation
 - `⌥⇧R`: review what was hidden last
 
